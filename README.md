@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi 👋, I'm Fatima Tariq
 
-<!--
-**FatimaTariq197/FatimaTariq197** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Frontend Web Developer Intern
 
-Here are some ideas to get you started:
+🎓 BS Computer Science Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently Learning
+- React
+
+## 🛠️ Skills
+- HTML5
+- CSS3
+- JavaScript
+- Git
+- GitHub
+
+## 🚀 Current Goal
+Build responsive and modern websites while improving my frontend development skills.
+
+## 📂 Featured Projects
+- Personal Portfolio Website
+- JavaScript Calculator
+- To-Do App
+- Responsive Landing Pages
+
+## 📫 Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/fatima-tariq-b5a0a7317
+- GitHub: https://github.com/FatimaTariq197
+
+---
+⭐ Thanks for visiting my profile!
